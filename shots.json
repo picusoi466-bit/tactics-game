@@ -1,0 +1,19 @@
+[
+    {
+        "name": "1-cover.jpg",
+        "query": "?shot=cover&seed=7"
+    },
+    {
+        "name": "2-battle.jpg",
+        "query": "?shot=battle&seed=7"
+    },
+    {
+        "name": "3-move.jpg",
+        "query": "?shot=move&seed=7"
+    },
+    {
+        "name": "4-victory.jpg",
+        "query": "?shot=victory&seed=7"
+    }
+]
+
